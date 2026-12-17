@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>#01 Plate Loaded Row · Lion's Den Makine Rehberi</title>
-<meta name="description" content="Lion's Den makine rehberi: Plate Loaded Row (dikey tutuş) doğru kullanım videosu ve ipuçları.">
+<meta name="description" content="Lion's Den makine rehberi: Plate Loaded Row doğru kullanım videosu ve ipuçları.">
 <meta name="theme-color" content="#0b0b0d">
 <link rel="icon" href="../../assets/icon-192.png">
 <link rel="apple-touch-icon" href="../../assets/icon-192.png">
@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Oswald:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../assets/style.css?v=3">
 </head>
 <body>
 
@@ -36,12 +36,12 @@
 
 <main class="wrap">
 
-  <div class="hero" id="hero">
-    <video id="vid" src="../../assets/row.mp4?v=2" poster="../../assets/row-poster.jpg" muted playsinline loop autoplay preload="auto" disablepictureinpicture disableremoteplayback controlslist="nodownload noplaybackrate"></video>
+  <div class="hero" id="hero" style="aspect-ratio:4/5">
+    <video id="vid" src="../../assets/row.mp4?v=3" poster="../../assets/row-poster.jpg" muted playsinline loop autoplay preload="auto" disablepictureinpicture disableremoteplayback controlslist="nodownload noplaybackrate"></video>
     <div class="shade"></div>
     <div class="hud">
       <div class="rep" id="rep"><small>TEKRAR</small><b><span id="repn">0</span><i>/10</i></b></div>
-      <div class="phase" id="phase">ÇEK</div>
+      <div class="phase" id="phase"></div>
     </div>
     <div class="cue" id="cue"></div>
     <div class="ctrl">
@@ -67,29 +67,20 @@
   <section class="sec">
     <h3>ÇALIŞAN KASLAR</h3>
     <div class="card muscles">
-      <svg id="body" viewBox="24 6 152 184" aria-label="Çalışan kaslar, arkadan görünüm">
-        <!-- silhouette (back view) -->
+      <svg id="body" viewBox="24 6 152 184" aria-label="Çalışan kaslar, arkadan üst gövde">
         <ellipse class="m-base" cx="100" cy="30" rx="17" ry="20"/>
         <path class="m-base" d="M89 46h22l3 16H86z"/>
         <path class="m-base" d="M60 64Q100 54 140 64L152 80Q155 120 142 152L134 192Q100 202 66 192L58 152Q45 120 48 80Z"/>
         <path class="m-base" d="M48 76Q34 82 32 110L27 160Q25 178 33 181L42 179Q47 162 49 142L57 100Z"/>
         <path class="m-base" d="M152 76Q166 82 168 110L173 160Q175 178 167 181L158 179Q153 162 151 142L143 100Z"/>
         <path class="m-base" d="M66 192H134L138 232L129 312H107L100 240L93 312H71L62 232Z"/>
-        <!-- inactive muscle groups -->
         <path class="m-off" d="M100 50L113 58L136 68L118 75L100 72L82 75L64 68L87 58Z"/>
-        <path class="m-off" d="M66 80L84 79L81 99L70 93Z"/>
-        <path class="m-off" d="M134 80L116 79L119 99L130 93Z"/>
+        <path class="m-off" d="M66 80L84 79L81 99L70 93Z"/><path class="m-off" d="M134 80L116 79L119 99L130 93Z"/>
         <path class="m-off" d="M96.5 124h7v60h-7z"/>
-        <path class="m-off" d="M37 108Q40 92 50 88L55 102L48 140Q40 138 36 128Z"/>
-        <path class="m-off" d="M163 108Q160 92 150 88L145 102L152 140Q160 138 164 128Z"/>
-        <!-- secondary: rear delts -->
-        <ellipse class="m-sec" cx="56" cy="81" rx="12" ry="12"/>
-        <ellipse class="m-sec" cx="144" cy="81" rx="12" ry="12"/>
-        <!-- primary: mid-trap + rhomboids -->
+        <path class="m-off" d="M37 108Q40 92 50 88L55 102L48 140Q40 138 36 128Z"/><path class="m-off" d="M163 108Q160 92 150 88L145 102L152 140Q160 138 164 128Z"/>
+        <ellipse class="m-sec" cx="56" cy="81" rx="12" ry="12"/><ellipse class="m-sec" cx="144" cy="81" rx="12" ry="12"/>
         <path class="m-pri" d="M100 75L118 77L112 111L100 123L88 111L82 77Z"/>
-        <!-- primary: lats -->
-        <path class="m-pri" d="M69 96C63 110 63 128 69 143C75 158 83 171 91 184L96.5 184L96.5 128L86 116L80 101Z"/>
-        <path class="m-pri" d="M131 96C137 110 137 128 131 143C125 158 117 171 109 184L103.5 184L103.5 128L114 116L120 101Z"/>
+        <path class="m-pri" d="M69 96C63 110 63 128 69 143C75 158 83 171 91 184L96.5 184L96.5 128L86 116L80 101Z"/><path class="m-pri" d="M131 96C137 110 137 128 131 143C125 158 117 171 109 184L103.5 184L103.5 128L114 116L120 101Z"/>
       </svg>
       <ul class="legend">
         <li><div class="k"><i></i>BİRİNCİL</div><b>Latissimus (kanat kası)</b><span>Sırtın genişliği ve çekiş gücü</span></li>
@@ -104,8 +95,8 @@
     <div class="steps" id="steps">
       <button class="step" data-t="0.4" data-end="5.2"><div class="n">1</div><div><b>Yerleş</b><span>Göğsünü pede tam yasla. Bir ayağın platformda, diğeri yerde sağlam dursun.</span></div><div class="play">▶ 0:00</div></button>
       <button class="step" data-t="5.0" data-end="5.9"><div class="n">2</div><div><b>Kavra</b><span>Kollarını tam uzat, dikey tutamakları avuç içlerin birbirine bakacak şekilde tut.</span></div><div class="play">▶ 0:05</div></button>
-      <button class="step" data-t="8.8" data-end="9.9"><div class="n">3</div><div><b>Çek</b><span>Dirseklerini gövdene yakın tutarak kaburgalarına doğru çek, tepe noktada kürek kemiklerini sık.</span></div><div class="play">▶ 0:09</div></button>
-      <button class="step" data-t="9.7" data-end="12.6"><div class="n">4</div><div><b>Kontrollü bırak</b><span>Ağırlığı yaklaşık 2 saniyede bırak. Kollar tam uzayınca sırtının esnediğini hisset.</span></div><div class="play">▶ 0:10</div></button>
+      <button class="step" data-t="8.8" data-end="9.9"><div class="n">3</div><div><b>Çek</b><span>Dirseklerini gövdene yakın tutarak kaburgalarına doğru çek, tepe noktada kürek kemiklerini sık.</span></div><div class="play">▶ 0:08</div></button>
+      <button class="step" data-t="9.7" data-end="12.6"><div class="n">4</div><div><b>Kontrollü bırak</b><span>Ağırlığı yaklaşık 2 saniyede bırak. Kollar tam uzayınca sırtının esnediğini hisset.</span></div><div class="play">▶ 0:09</div></button>
     </div>
   </section>
 
@@ -136,7 +127,7 @@
 
   <div class="foot">
     <b>LION'S DEN</b> · Etimesgut / Ankara<br>
-    Makine rehberi
+    <a href="../../" style="color:var(--gold)">Tüm makineler</a>
     <div><span class="demo-pill">DEMO SÜRÜMÜ</span></div>
   </div>
 </main>
@@ -153,7 +144,7 @@
       <button class="opt" data-v="Temizlik gerekiyor"><span class="e">🧽</span>Temizlik</button>
       <button class="opt" data-v="Diğer"><span class="e">💬</span>Diğer</button>
     </div>
-    <textarea id="note" placeholder="İstersen kısaca açıkla (ör. sol tutamak gevşek)"></textarea>
+    <textarea id="note" placeholder="İstersen kısaca açıkla (ör. tutamak gevşek)"></textarea>
     <div class="anon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>İsim gerekmez, bildirim anonim gönderilir.</div>
     <button class="btn wait" id="send">Önce yukarıdan bir seçenek seç</button>
   </div>
@@ -167,108 +158,7 @@
   </div>
 </div>
 
-<script>
-(function(){
-  // ---- timeline measured from the video (seconds) ----
-  var REPS=[6.0,9.6,14.0,18.0,22.2,25.9,29.6,33.7,37.6,41.4];
-  var CUES=[
-    [0.4,4.6,'HAZIRLIK','Göğsünü pede yasla'],
-    [5.0,8.3,'KAVRAMA','Kollar uzun, tutamaklar dikey'],
-    [8.6,12.2,'ÇEKİŞ','Dirsekleri kaburgalara çek'],
-    [12.5,16.6,'TEMPO','2 saniyede kontrollü bırak'],
-    [17.0,20.6,'NEFES','Çekerken ver, bırakırken al'],
-    [21.0,25.7,'DİKKAT','Göğüs pedden ayrılmasın'],
-    [26.4,30.6,'DURUŞ','Omuzlar aşağıda, boyun nötr'],
-    [31.0,35.4,'ÖNERİ','3 set × 10–12 tekrar'],
-    [36.4,40.2,'GÜVENLİK','Form bozulursa ağırlığı azalt'],
-    [40.6,45.5,'LION\'S DEN','İyi antrenmanlar!']
-  ];
-  var v=document.getElementById('vid'), cueBox=document.getElementById('cue');
-  var repEl=document.getElementById('rep'), repN=document.getElementById('repn'), phase=document.getElementById('phase');
-  var progi=document.getElementById('progi'), prog=document.getElementById('prog'), body=document.getElementById('body');
-  var steps=[].slice.call(document.querySelectorAll('.step'));
-  var cueEls=CUES.map(function(c){
-    var d=document.createElement('div'); d.className='c';
-    d.innerHTML='<div class="bar"></div><div><small>'+c[2]+'</small><strong>'+c[3]+'</strong></div>';
-    cueBox.appendChild(d); return d;
-  });
-  var DUR=46;
-  REPS.forEach(function(r){var t=document.createElement('span');t.className='tick';t.style.left=(r/DUR*100)+'%';prog.appendChild(t);});
-
-  var lastRep=-1;
-  function tick(){
-    var t=v.currentTime||0;
-    if(v.duration) DUR=v.duration;
-    var n=0; for(var i=0;i<REPS.length;i++){ if(t>=REPS[i]) n=i+1; }
-    if(n!==lastRep){ repN.textContent=n; if(n>0 && lastRep>=0 && n>lastRep){ repEl.classList.remove('bump'); void repEl.offsetWidth; repEl.classList.add('bump'); } lastRep=n; }
-    var ph='', flex=false;
-    for(var j=0;j<REPS.length;j++){
-      var r=REPS[j];
-      if(t>=r-0.75 && t<r+0.15){ph='pull';}
-      else if(t>=r+0.15 && t<r+2.1 && ph===''){ph='rel';}
-      if(t>=r-0.4 && t<r+0.5) flex=true;
-    }
-    phase.className='phase'+(ph?' on':'')+(ph==='pull'?' pull':'');
-    phase.textContent= ph==='pull'?'ÇEK ↑':'KONTROLLÜ BIRAK ↓';
-    body.classList.toggle('flex',flex);
-    CUES.forEach(function(c,k){ cueEls[k].classList.toggle('on', t>=c[0] && t<c[1]); });
-    progi.style.width=(t/DUR*100)+'%';
-    steps.forEach(function(s){ var a=+s.dataset.t, e=+s.dataset.end; s.classList.toggle('act', t>=a && t<e+0.6); });
-    requestAnimationFrame(tick);
-  }
-  requestAnimationFrame(tick);
-
-  // ---- autoplay safety (some browsers block until interaction) ----
-  function tryPlay(){ var p=v.play(); if(p&&p.catch) p.catch(function(){}); }
-  tryPlay();
-  document.addEventListener('touchstart',function once(){ if(v.paused) tryPlay(); document.removeEventListener('touchstart',once); },{passive:true});
-
-  // ---- sound ----
-  var sb=document.getElementById('sound'), st=document.getElementById('soundTxt');
-  function paintSound(){
-    var on=!v.muted; sb.classList.toggle('live',on);
-    st.textContent= on?'Anlatım açık':'Sesli anlatım';
-    document.getElementById('mx').style.display= on?'none':'';
-    document.getElementById('w1').style.display= on?'':'none';
-    document.getElementById('w2').style.display= on?'':'none';
-  }
-  sb.addEventListener('click',function(){
-    if(v.muted){ v.muted=false; v.currentTime=0; } else { v.muted=true; }
-    tryPlay(); paintSound();
-  });
-  paintSound();
-  v.addEventListener('click',function(){ v.paused?tryPlay():v.pause(); });
-  prog.addEventListener('click',function(e){ var b=prog.getBoundingClientRect(); v.currentTime=(e.clientX-b.left)/b.width*DUR; tryPlay(); });
-
-  // ---- steps seek ----
-  steps.forEach(function(s){ s.addEventListener('click',function(){
-    v.currentTime=+s.dataset.t; tryPlay();
-    document.getElementById('hero').scrollIntoView({behavior:'smooth',block:'start'});
-  });});
-
-  // ---- splash ----
-  var sp=document.getElementById('splash');
-  function hideSplash(){ sp.classList.add('hide'); }
-  setTimeout(hideSplash,1900); sp.addEventListener('click',hideSplash);
-
-  // ---- report sheet (demo) ----
-  var sheet=document.getElementById('sheet'), bg=document.getElementById('sheetBg'), send=document.getElementById('send');
-  var chosen=null;
-  function openS(){ sheet.classList.add('on'); bg.classList.add('on'); }
-  function closeS(){ sheet.classList.remove('on'); bg.classList.remove('on');
-    setTimeout(function(){ document.getElementById('formView').hidden=false; document.getElementById('doneView').hidden=true; },350); }
-  document.getElementById('openReport').addEventListener('click',openS);
-  bg.addEventListener('click',closeS); document.getElementById('close').addEventListener('click',closeS);
-  [].forEach.call(document.querySelectorAll('.opt'),function(o){ o.addEventListener('click',function(){
-    [].forEach.call(document.querySelectorAll('.opt'),function(x){x.classList.remove('sel');});
-    o.classList.add('sel'); chosen=o.dataset.v; send.classList.remove('wait'); send.textContent='Salon yönetimine gönder'; });});
-  send.addEventListener('click',function(){
-    if(!chosen){ var op=document.getElementById('opts'); op.classList.remove('nudge'); void op.offsetWidth; op.classList.add('nudge'); return; }
-    var item={m:'#01 Plate Loaded Row',type:chosen,note:document.getElementById('note').value.trim(),at:Date.now()};
-    try{ var a=JSON.parse(localStorage.getItem('ld_reports')||'[]'); a.unshift(item); localStorage.setItem('ld_reports',JSON.stringify(a.slice(0,5))); }catch(e){}
-    document.getElementById('formView').hidden=true; document.getElementById('doneView').hidden=false;
-  });
-})();
-</script>
+<script>window.MACHINE={"name": "#01 Plate Loaded Row", "duration": 45.77, "reps": [6.0, 9.6, 14.0, 18.0, 22.2, 25.9, 29.6, 33.7, 37.6, 41.4], "pre": [0.75, "ÇEK ↑"], "hold": [0.15, "ÇEK ↑"], "post": [1.95, "KONTROLLÜ BIRAK ↓"], "cues": [[0.4, 4.6, "HAZIRLIK", "Göğsünü pede yasla"], [5.0, 8.3, "KAVRAMA", "Kollar uzun, tutamaklar dikey"], [8.6, 12.2, "ÇEKİŞ", "Dirsekleri kaburgalara çek"], [12.5, 16.6, "TEMPO", "2 saniyede kontrollü bırak"], [17.0, 20.6, "NEFES", "Çekerken ver, bırakırken al"], [21.0, 25.7, "DİKKAT", "Göğüs pedden ayrılmasın"], [26.4, 30.6, "DURUŞ", "Omuzlar aşağıda, boyun nötr"], [31.0, 35.4, "ÖNERİ", "3 set × 10–12 tekrar"], [36.4, 40.2, "GÜVENLİK", "Form bozulursa ağırlığı azalt"], [40.6, 45.5, "LION'S DEN", "İyi antrenmanlar!"]]};</script>
+<script src="../../assets/machine.js?v=3"></script>
 </body>
 </html>

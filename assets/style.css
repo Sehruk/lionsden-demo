@@ -147,7 +147,9 @@ svg.flex .m-pri{filter:drop-shadow(0 0 6px rgba(255,200,80,.95)) brightness(1.25
 .sheet textarea:focus{outline:none;border-color:var(--gold-dim)}
 .anon{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:12.5px;margin-top:10px}
 .btn{display:block;text-align:center;width:100%;margin-top:16px;padding:15px;border-radius:14px;background:var(--gold);color:#16120a;font-weight:700;font-size:15.5px;letter-spacing:.01em;transition:opacity .2s}
-.btn:disabled{opacity:.35}
+.btn.wait{background:#2a2a31;color:#a9a5ae}
+.opts.nudge .opt{animation:nudge .5s}
+@keyframes nudge{30%{border-color:var(--gold);transform:scale(1.04)}}
 .btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line);margin-top:10px}
 .done{text-align:center;padding:12px 0 4px}
 .done .ok{width:72px;height:72px;border-radius:50%;margin:6px auto 14px;display:grid;place-items:center;background:rgba(62,207,142,.12);border:2px solid var(--ok);animation:pop .5s cubic-bezier(.2,1.4,.4,1)}

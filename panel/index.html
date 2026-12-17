@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Yönetici Paneli (Demo) · Lion's Den</title>
+<meta name="theme-color" content="#0b0b0d">
+<meta name="robots" content="noindex">
+<link rel="icon" href="../assets/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Oswald:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../"><img src="../assets/logo.png" alt=""><b>LION'S <span>DEN</span></b></a>
+    <span class="tag">YÖNETİCİ</span>
+  </div>
+</header>
+<main class="wrap">
+  <div class="ttl">
+    <div class="no">YÖNETİCİ PANELİ · ÖNİZLEME</div>
+    <h2>Bu hafta salonda</h2>
+    <p>Üyelerin bildirimleri ve makine rehberi kullanımı tek ekranda.</p>
+    <div class="chips"><span class="chip"><b>Örnek veriler</b> · demo amaçlıdır</span></div>
+  </div>
+
+  <section class="sec">
+    <h3>ÖZET</h3>
+    <div class="kpis">
+      <div class="kpi"><span>QR okutma</span><b>412</b><em>▲ %18 geçen haftaya göre</em></div>
+      <div class="kpi warn"><span>Açık bildirim</span><b id="openCount">3</b><em style="color:var(--muted)">ortalama çözüm 1,4 gün</em></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h3>BİLDİRİMLER</h3>
+    <div class="rlist" id="rlist">
+      <div class="r"><div class="ic">🧽</div><div><b>Temizlik gerekiyor</b><span>Kablo istasyonu · "Tutamaklar yapış yapış"</span><div class="meta">Dün 21:40 · anonim</div></div><span class="badge n">Yeni</span></div>
+      <div class="r"><div class="ic">🔧</div><div><b>Arızalı / çalışmıyor</b><span>Koşu bandı · "Hız düğmesi tepki vermiyor"</span><div class="meta">Dün 18:12 · anonim</div></div><span class="badge p">İşlemde</span></div>
+      <div class="r"><div class="ic">💬</div><div><b>Öneri</b><span>Genel · "Soyunma odasına saç kurutma makinesi"</span><div class="meta">2 gün önce · anonim</div></div><span class="badge p">İşlemde</span></div>
+      <div class="r"><div class="ic">🔩</div><div><b>Parça gevşek</b><span>Leg press · "Emniyet kolu oynuyor"</span><div class="meta">4 gün önce · anonim</div></div><span class="badge d">Çözüldü</span></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h3>EN ÇOK İZLENEN REHBERLER</h3>
+    <div class="card bars">
+      <div class="barrow"><span>#01 Plate Loaded Row</span><div class="t"><i style="width:92%"></i></div><em>128</em></div>
+      <div class="barrow"><span>Leg press</span><div class="t"><i style="width:71%"></i></div><em>99</em></div>
+      <div class="barrow"><span>Kablo istasyonu</span><div class="t"><i style="width:55%"></i></div><em>77</em></div>
+      <div class="barrow"><span>Lat pulldown</span><div class="t"><i style="width:40%"></i></div><em>56</em></div>
+    </div>
+    <div class="note"><svg viewBox="0 0 24 24" fill="none" stroke="#f2b63c" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg><span>Hangi makinenin en çok merak edildiğini görmek, antrenör yönlendirmesi ve yeni içerik için yol gösterir.</span></div>
+  </section>
+
+  <a class="backlink" href="../m/01/">← Makine rehberine dön</a>
+  <div class="foot"><span class="demo-pill">DEMO · ÖRNEK VERİLER</span></div>
+</main>
+<script>
+(function(){
+  var icons={'Arızalı / çalışmıyor':'🔧','Parça gevşek / eksik':'🔩','Temizlik gerekiyor':'🧽','Diğer':'💬'};
+  var a=[]; try{ a=JSON.parse(localStorage.getItem('ld_reports')||'[]'); }catch(e){}
+  var list=document.getElementById('rlist');
+  function esc(s){ return s.replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
+  a.slice().reverse().forEach(function(r){
+    var d=document.createElement('div'); d.className='r new';
+    var mins=Math.max(0,Math.round((Date.now()-r.at)/60000));
+    var when= mins<1?'Az önce':mins+' dk önce';
+    d.innerHTML='<div class="ic">'+(icons[r.type]||'💬')+'</div><div><b>'+esc(r.type||'Bildirim')+'</b><span>'+esc(r.m)+(r.note?' · "'+esc(r.note)+'"':'')+'</span><div class="meta">'+when+' · anonim · QR üzerinden</div></div><span class="badge n">Yeni</span>';
+    list.insertBefore(d,list.firstChild);
+  });
+  if(a.length) document.getElementById('openCount').textContent=3+a.length;
+})();
+</script>
+</body>
+</html>
